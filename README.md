@@ -50,3 +50,7 @@ Quit your DAW and unzip the download. For a plug-in, copy the **entire** `VPFX.v
 Check the direct monitoring control on your audio interface. If you hear both the dry input and the processed track, turn down the direct signal and listen through VPFX.
 
 </details>
+
+## Licences
+
+VPFX uses [JUCE 8 Starter](https://juce.com/legal/juce-8-licence/). The MIT licence in each download covers META IIII’s own code. JUCE and other third-party components retain their own licences.
