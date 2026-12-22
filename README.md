@@ -1,17 +1,17 @@
-![META IIII · VPFX — Four black guitar and bass pedals with red, green, blue and violet indicators](vpfx.webp)
+![META IIII · VPFX — RATTHEW, ЛОЖКА, ECHO IIII and ALYSSA on a black guitar and bass pedalboard](vpfx.webp)
 
 <p align="center"><strong>Four pedals for guitar and bass. Plug straight into your interface and play.</strong></p>
 <p align="center"><a href="#downloads">Downloads</a> &nbsp; · &nbsp; <a href="#the-pedals">The pedals</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#first-sound">First sound</a></p>
 
 ## Downloads
 
-**[VPFX 0.1.0](https://github.com/METAIIII/vpfx-releases/releases/tag/v0.1.0)** · [Checksums](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/SHA256SUMS.txt) · [All versions](https://github.com/METAIIII/vpfx-releases/releases)
+**[VPFX 0.2.0](https://github.com/METAIIII/vpfx-releases/releases/tag/v0.2.0)** · [Checksums](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/SHA256SUMS.txt) · [All versions](https://github.com/METAIIII/vpfx-releases/releases)
 
 | Platform | Plug-in | Play without a DAW |
 | --- | --- | --- |
-| macOS 12+ · Apple Silicon and Intel | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-macOS-universal-VST3.zip) · [Audio Unit](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-macOS-universal-AU.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-macOS-universal-Standalone.zip) |
-| Windows · x64 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-Windows-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-Windows-x64-Standalone.zip) |
-| Linux · x64, built on Ubuntu 24.04 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-Linux-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.1.0/VPFX-0.1.0-Linux-x64-Standalone.zip) |
+| macOS 12+ · Apple Silicon and Intel | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-VST3.zip) · [Audio Unit](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-AU.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-Standalone.zip) |
+| Windows · x64 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Windows-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Windows-x64-Standalone.zip) |
+| Linux · x64, built on Ubuntu 24.04 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Linux-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Linux-x64-Standalone.zip) |
 
 Download one ZIP from the table above and extract it. Choose **Audio Unit** for Logic Pro or GarageBand, **VST3** for Ableton Live, REAPER or Cubase, or **Standalone** to play without a recording app.
 
@@ -20,7 +20,7 @@ Download one ZIP from the table above and extract it. Choose **Audio Unit** for 
 | Signal path | Sound | Try this |
 | --- | --- | --- |
 | 🔴 **RATTHEW** | Distortion | Start with Grit at 3 for a ragged edge. Push it to 8 for long, singing notes. |
-| 🟢 **Soviet Pickle** | Bass fuzz | Tune down to Drop C and keep Mix around 80% for a clear attack under the fuzz. |
+| 🟢 **ЛОЖКА** (SPOON) | Bass fuzz | Tune down to Drop C and keep Mix around 80% for a clear attack under the fuzz. |
 | 🔵 **ECHO IIII** | Analogue-style delay | Hold a chord, turn up Repeats and ease Time back to bend the echoes up in pitch. |
 | 🟣 **ALYSSA** | Chorus and room reverb | Let a clean chord ring. Turn Depth up slowly, then bring in Reverb to soften the edges. |
 
