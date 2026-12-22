@@ -1,6 +1,6 @@
 ![META IIII · VPFX — RATTHEW, ЛОЖКА, ECHO IIII and ALYSSA on a black guitar and bass pedalboard](vpfx.webp)
 
-<p align="center"><strong>Four pedals for guitar and bass. Plug straight into your interface and play.</strong></p>
+<p align="center"><strong>Four pedals, the PLUO amp and two speaker cabinets for guitar and bass.</strong></p>
 <p align="center"><a href="#downloads">Downloads</a> &nbsp; · &nbsp; <a href="#the-pedals">The pedals</a> &nbsp; · &nbsp; <a href="#installation">Installation</a> &nbsp; · &nbsp; <a href="#first-sound">First sound</a></p>
 
 ## Downloads
@@ -15,6 +15,8 @@
 
 Download one ZIP from the table above and extract it. Choose **Audio Unit** for Logic Pro or GarageBand, **VST3** for Ableton Live, REAPER or Cubase, or **Standalone** to play without a recording app.
 
+**Upgrading from 0.1.0?** Note your fuzz settings before updating. The pedal now appears as **SPOON** in DAW automation. You’ll need to restore its settings and reassign its automation manually.
+
 ## The pedals
 
 | Signal path | Sound | Try this |
@@ -23,6 +25,14 @@ Download one ZIP from the table above and extract it. Choose **Audio Unit** for 
 | 🟢 **ЛОЖКА** (SPOON) | Bass fuzz | Tune down to Drop C and keep Mix around 80% for a clear attack under the fuzz. |
 | 🔵 **ECHO IIII** | Analogue-style delay | Hold a chord, turn up Repeats and ease Time back to bend the echoes up in pitch. |
 | 🟣 **ALYSSA** | Chorus and room reverb | Let a clean chord ring. Turn Depth up slowly, then bring in Reverb to soften the edges. |
+
+Drag the pedals by their cases to rearrange the signal from left to right. Your DAW saves the order with your session.
+
+## PLUO amp and cabinet
+
+Choose **Guitar** for a tight drive into a 4×12 or **Bass** for deep lows through a 4×10. To mix and match, click the cabinet selector. Shift-click to return to Auto.
+
+Drag the taped X towards the centre for a brighter sound or towards the rim for a softer top end. Double-click the grille to reset the mic.
 
 ## Installation
 
@@ -35,14 +45,14 @@ Quit your DAW and unzip the download. For a plug-in, copy the **entire** `VPFX.v
 | Windows · VST3 | `C:\Program Files\Common Files\VST3\` |
 | Linux · VST3 | `~/.vst3/` |
 
-**Standalone** players can open VPFX directly and select their interface under **Audio/MIDI Settings**. Each ZIP includes an `INSTALL.txt` with platform-specific instructions.
+**Standalone** players can open VPFX directly and select their interface under **Audio/MIDI Settings**. Each ZIP includes an `INSTALL.txt` with platform-specific instructions. Mac builds are ad hoc signed and have not been notarized. Windows builds are unsigned.
 
 ## First sound
 
 1. Connect your guitar or bass to the instrument input on your interface. Start with the output volume low.
-2. Open VPFX on a monitored audio track or launch the standalone app. Choose your **TUNING** on the bottom rail.
-3. **All four pedals start off.** Click a footswitch to turn one on. Drag a knob up or down to change the sound.
-4. Turn **CAB** on for headphones or monitors. Leave it off if your amp simulator already includes a cabinet.
+2. Open VPFX on a monitored audio track or launch the standalone app. Choose your **TUNING** above the pedals.
+3. **All four pedals, AMP and CAB start off.** Click a footswitch to turn one on. Drag a knob up or down to change the sound.
+4. For headphones or monitors, turn on **AMP** and **CAB**. If you use another amp and cab simulator, leave both off.
 
 <details>
 <summary><strong>Hearing a clean signal underneath the effects?</strong></summary>
