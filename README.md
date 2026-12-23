@@ -5,13 +5,13 @@
 
 ## Downloads
 
-**[VPFX 0.2.0](https://github.com/METAIIII/vpfx-releases/releases/tag/v0.2.0)** · [Checksums](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/SHA256SUMS.txt) · [All versions](https://github.com/METAIIII/vpfx-releases/releases)
+**[VPFX 0.2.1](https://github.com/METAIIII/vpfx-releases/releases/tag/v0.2.1)** · [Checksums](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/SHA256SUMS.txt) · [All versions](https://github.com/METAIIII/vpfx-releases/releases)
 
 | Platform | Plug-in | Play without a DAW |
 | --- | --- | --- |
-| macOS 12+ · Apple Silicon and Intel | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-VST3.zip) · [Audio Unit](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-AU.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-macOS-universal-Standalone.zip) |
-| Windows · x64 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Windows-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Windows-x64-Standalone.zip) |
-| Linux · x64, built on Ubuntu 24.04 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Linux-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.0/VPFX-0.2.0-Linux-x64-Standalone.zip) |
+| macOS 12+ · Apple Silicon and Intel | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-macOS-universal-VST3.zip) · [Audio Unit](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-macOS-universal-AU.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-macOS-universal-Standalone.zip) |
+| Windows · x64 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-Windows-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-Windows-x64-Standalone.zip) |
+| Linux · x64, built on Ubuntu 24.04 | [VST3](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-Linux-x64-VST3.zip) | [Standalone](https://github.com/METAIIII/vpfx-releases/releases/download/v0.2.1/VPFX-0.2.1-Linux-x64-Standalone.zip) |
 
 Download one ZIP from the table above and extract it. Choose **Audio Unit** for Logic Pro or GarageBand, **VST3** for Ableton Live, REAPER or Cubase, or **Standalone** to play without a recording app.
 
